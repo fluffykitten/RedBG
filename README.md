@@ -22,8 +22,8 @@ Aplikasi web untuk mengubah latar belakang foto menjadi merah (atau warna lain) 
 
 ```bash
 # Clone repository
-git clone https://github.com/USERNAME/latar-merah.git
-cd latar-merah
+git clone https://github.com/smabibs/LatarMerah.git
+cd LatarMerah
 
 # Install dependencies
 npm install
