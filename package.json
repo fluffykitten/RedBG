@@ -1,0 +1,26 @@
+{
+  "name": "latar-merah",
+  "version": "1.0.0",
+  "description": "Aplikasi ubah latar foto menjadi merah untuk pas foto",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup": "node scripts/copy-mediapipe.js",
+    "postinstall": "node scripts/copy-mediapipe.js"
+  },
+  "keywords": [
+    "background-removal",
+    "pas-foto",
+    "remove-bg"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@mediapipe/selfie_segmentation": "^0.1.1675465747",
+    "jszip": "^3.10.1"
+  }
+}
